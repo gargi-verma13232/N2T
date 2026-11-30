@@ -26,9 +26,12 @@ N2T/
 │
 ├── 2. Lab Assignments/
 │   ├── GargiVerma_2501010223_Lab1.pdf     # Lab 1: Elementary Logic Gates & Multiplexers
-│   └── GargiVerma_2501010223_Lab2.pdf     # Lab 2: Boolean Arithmetic & ALU Design
+│   ├── GargiVerma_2501010223_Lab2.pdf     # Lab 2: Boolean Arithmetic & ALU Design
+│   ├── GargiVerma_2501010223_Lab3.pdf     # Lab 3: Sequential Logic (Registers, RAM Hierarchy, PC)
+│   └── GargiVerma_2501010223_Lab4.pdf     # Lab 4: Assembly Programming & Low-Level Algorithms
 │
 └── 3. Capstone Project/
+    ├── Capstone_FinalReport.pdf           # Primary Capstone Final Report
     └── Project Folder/
         ├── Part-A-Computer/               # Hardware Description Language (HDL) Chips
         │   ├── CPU.hdl                    # Central Processing Unit implementation
@@ -61,6 +64,7 @@ N2T/
         │
         ├── screenshots/                   # Verification & Simulation Evidence
         │   ├── Part-A/                    # Hardware simulator outputs
+        │   │   └── CPU-Test-Result.jpeg
         │   ├── Part-B/                    # Assembler comparison & duplicate label verification
         │   │   ├── Add_Comparison.jpeg
         │   │   ├── Max_Comparisons.jpeg
@@ -69,6 +73,8 @@ N2T/
         │   │   ├── Duplicate-Label-Test.png
         │   │   └── WhatsApp Image 2026-11-27 at 7.21.28 PM.jpeg
         │   └── Part-C/                    # CPU Emulator raster display outputs
+        │       ├── box.jpeg
+        │       └── BoxHack.jpeg
         │
         └── README.md                      # Capstone Project specific documentation
 ```
@@ -86,6 +92,8 @@ N2T/
 ### 2. Lab Assignments (`2. Lab Assignments/`)
 * **Lab 1 (`GargiVerma_2501010223_Lab1.pdf`)**: Practical implementation and simulation of basic logic gates and multi-bit multiplexer/demultiplexer networks using Hardware Description Language (HDL).
 * **Lab 2 (`GargiVerma_2501010223_Lab2.pdf`)**: Construction of binary arithmetic circuits: `HalfAdder`, `FullAdder`, 16-bit Adder (`Add16`), 16-bit Incrementer (`Inc16`), and the complete 16-bit Arithmetic Logic Unit (`ALU`).
+* **Lab 3 (`GargiVerma_2501010223_Lab3.pdf`)**: Implementation and simulation of Sequential Logic elements: 1-bit register (`Bit`), 16-bit register (`Register`), RAM hierarchy (`RAM8`, `RAM64`, `RAM512`, `RAM4K`, `RAM16K`), and 16-bit Program Counter (`PC`).
+* **Lab 4 (`GargiVerma_2501010223_Lab4.pdf`)**: Assembly Language programming on the Hack platform, implementing low-level algorithms (`Mult.asm`, `Fill.asm`), memory-mapped I/O interaction, and translation to Hack machine code.
 
 ---
 
